@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Halifax Line — Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E1325">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #0E1325;
+      --bg2: #1B2A5B;
+      --card: rgba(255,255,255,0.06);
+      --text: #ffffff;
+      --muted: rgba(255,255,255,0.75);
+      --accent: #2D5BFF;
+      --accent2: #00C2FF;
+      --border: rgba(255,255,255,0.15);
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+      --radius: 18px;
+      --maxw: 980px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 28px 16px 64px; }
+    .hero {
+      display: grid; gap: 16px; padding: 28px; border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(45,91,255,0.25), rgba(0,194,255,0.18));
+      border: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0; font-size: 32px; font-weight: 700; letter-spacing: 0.3px; }
+    .hero p { margin: 0; color: var(--muted); }
+    .grid { display: grid; gap: 16px; margin-top: 18px; }
+    @media (min-width: 800px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    .card h2 { margin: 0 0 10px; font-size: 18px; }
+    .card p { margin: 6px 0; color: var(--muted); }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px;
+      color: #fff; text-decoration: none; border-radius: 12px; font-weight: 600; letter-spacing: 0.2px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: var(--shadow);
+    }
+    .btn.secondary {
+      background: transparent; border: 1px solid var(--border); color: var(--text);
+    }
+    .list { padding-left: 18px; color: var(--muted); }
+    .list li { margin: 6px 0; }
+    .pill {
+      display: inline-block; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.08); border: 1px solid var(--border); color: var(--muted); font-size: 12px;
+    }
+    footer { margin-top: 26px; color: var(--muted); font-size: 13px; text-align: center; }
+    a { color: #8ecbff; }
+    .k { color: #b5c6ff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Halifax Line — Support</h1>
+        <p>We’re here to help with sign‑in, matches, chats, and account issues.</p>
+      </div>
+      <div class="btns">
+        <!-- Update email below -->
+        <a class="btn" href="mailto:support@halifaxline.app?subject=Support%20request%20(Halifax%20Line)">&nbsp;✉️&nbsp; Email support</a>
+        <!-- Replace YOUR_GITHUB_USERNAME/repo if you want to accept issues -->
+        <a class="btn secondary" href="https://github.com/YOUR_GITHUB_USERNAME/halifax-line-support/issues/new/choose" target="_blank" rel="noopener">🐛 Open an issue</a>
+      </div>
+      <div><span class="pill">Avg response: 24–48h • Mon–Fri</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Contact information</h2>
+        <p>Email: <a href="mailto:support@halifaxline.app">support@halifaxline.app</a></p>
+        <p>GitHub: <a href="https://github.com/YOUR_GITHUB_USERNAME">github.com/YOUR_GITHUB_USERNAME</a></p>
+        <p>When you write, please include:</p>
+        <ul class="list">
+          <li>Your display name and account email</li>
+          <li>Phone model & OS (e.g., iPhone 15 iOS 18.0 / Pixel 7 Android 14)</li>
+          <li>App version (Settings → About)</li>
+          <li>Steps to reproduce the issue (screenshots/video help!)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Common requests</h2>
+        <ul class="list">
+          <li>Account deletion: Settings → Delete Account</li>
+          <li>Can’t sign up: ensure you’re within Halifax geofence and 18+</li>
+          <li>No matches: set the same route and overlapping time window; try refreshing Discover</li>
+          <li>No notifications: allow notifications in system settings and ensure you’re logged in</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Report a user</h2>
+        <p>Use “Block user” in chat. For serious safety issues, email us with details and screenshots.</p>
+      </div>
+
+      <div class="card">
+        <h2>Data & privacy</h2>
+        <p>We request location once during sign‑up to verify you’re within the Halifax area. We don’t track location in the background.</p>
+        <p>See: <a href="https://example.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> • <a href="https://example.com/terms" target="_blank" rel="noopener">Terms</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span class="k">Halifax Line</span> — Made for riders in Halifax. Be kind. 🚍💙</p>
+    </footer>
+  </div>
+</body>
+</html>
